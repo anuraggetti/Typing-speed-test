@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Typing Speed Test</h1>
+    <p id="sentence" class="sentence">Loading...</p>
+    <textarea id="input" placeholder="Start typing here..."></textarea>
+    <div class="stats">
+      <span id="timer">Time: 60s</span>
+      <span id="wpm">WPM: 0</span>
+      <span id="accuracy">Accuracy: 0%</span>
+    </div>
+    <div class="controls">
+      <select id="duration">
+        <option value="30">30 seconds</option>
+        <option value="60" selected>60 seconds</option>
+        <option value="90">90 seconds</option>
+      </select>
+      <button id="startBtn">Start Test</button>
+      <button id="resetBtn">Reset</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
